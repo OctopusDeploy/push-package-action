@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.9](https://github.com/OctopusDeploy/push-package-action/compare/v4.0.8...v4.0.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @octopusdeploy/api-client to v3.11.7 ([#643](https://github.com/OctopusDeploy/push-package-action/issues/643)) ([d85e543](https://github.com/OctopusDeploy/push-package-action/commit/d85e5436493129e71e2df47f36cdf53fe6f786ad))
+
 ## [4.0.8](https://github.com/OctopusDeploy/push-package-action/compare/v4.0.7...v4.0.8) (2026-10-28)
 
 
