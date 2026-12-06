@@ -6,7 +6,7 @@
   "dependencies": {
     "@actions/core": "3.0.1",
     "@octopusdeploy/api-client": "3.11.7",
-    "glob": "8.1.0"
+    "glob": "14.0.6"
   },
   "description": "GitHub Action to Push a Package to Octopus Deploy",
   "devDependencies": {
